@@ -6,5 +6,6 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1174-immediate-food-delivery-ii](https://github.com/kumod007/sql-problem-solutions/tree/main/1174-immediate-food-delivery-ii/) | Medium |
 | [1757-recyclable-and-low-fat-products](https://github.com/kumod007/sql-problem-solutions/tree/main/LeetCode/Easy/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
