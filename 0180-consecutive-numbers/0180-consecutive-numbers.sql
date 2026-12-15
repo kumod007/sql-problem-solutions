@@ -20,9 +20,10 @@
 -- Method 3: Using Dynamic Logic
 
 with table_1 as (
-select *, 
-cast(id as signed)- cast(row_number() over(partition by num order by id) as signed) as rankk
+select *,
+id - row_number() over(partition by num order by id) as rankk
 from logs)
 
-select distinct num as ConsecutiveNums from table_1
-group by num,rankk having count(*)>=3;
+
+select distinct num as ConsecutiveNums  from table_1
+group by num,rankk having count(*)>=3
