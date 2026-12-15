@@ -1,5 +1,10 @@
 # Write your MySQL query statement below
 
+-- Solution 1: Self Join 
+-- select a.name as employee from employee as a
+-- join employee as b on a.managerid=b.id
+-- where a.salary>b.salary;
+
+-- Solution 2: Correlated Subquery
 select a.name as employee from employee as a
-join employee as b on a.managerid=b.id
-where a.salary>b.salary;
+where a.salary > (select b.salary from employee as b where a.managerid=b.id);
