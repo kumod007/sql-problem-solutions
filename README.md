@@ -10,6 +10,7 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [0181-employees-earning-more-than-their-managers](https://github.com/kumod007/sql-problem-solutions/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 | [0196-delete-duplicate-emails](https://github.com/kumod007/sql-problem-solutions/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [0197-rising-temperature](https://github.com/kumod007/sql-problem-solutions/tree/main/0197-rising-temperature/) | Easy |
+| [0550-game-play-analysis-iv](https://github.com/kumod007/sql-problem-solutions/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/kumod007/sql-problem-solutions/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0626-exchange-seats](https://github.com/kumod007/sql-problem-solutions/tree/main/0626-exchange-seats/) | Medium |
 | [1164-product-price-at-a-given-date](https://github.com/kumod007/sql-problem-solutions/tree/main/1164-product-price-at-a-given-date/) | Medium |
