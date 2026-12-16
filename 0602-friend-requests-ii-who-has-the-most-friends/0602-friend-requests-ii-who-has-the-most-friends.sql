@@ -9,13 +9,18 @@
 -- select requester_id as id,num from table_2 where num=(select max(num) from table_2);
 
 
--- Method 2: 
+-- Method 2: Easier Union ALL
 with table_1 as (
     select requester_id as id from RequestAccepted
     union all
-    select accepter_id as id from RequestAccepted)
+    select accepter_id as id from RequestAccepted),
 
-select id,count(*) as num from table_1
-group by id order by num desc limit 1;
+table_2 as(
+select id,count(*) as num,rank() over(order by count(*) desc) as ranking from table_1 group by id)
+
+select id,num from table_2 where ranking=1;
+
+
+
 
 
