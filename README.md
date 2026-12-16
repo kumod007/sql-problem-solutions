@@ -14,6 +14,7 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [0626-exchange-seats](https://github.com/kumod007/sql-problem-solutions/tree/main/0626-exchange-seats/) | Medium |
 | [1164-product-price-at-a-given-date](https://github.com/kumod007/sql-problem-solutions/tree/main/1164-product-price-at-a-given-date/) | Medium |
 | [1174-immediate-food-delivery-ii](https://github.com/kumod007/sql-problem-solutions/tree/main/1174-immediate-food-delivery-ii/) | Medium |
+| [1204-last-person-to-fit-in-the-bus](https://github.com/kumod007/sql-problem-solutions/tree/main/1204-last-person-to-fit-in-the-bus/) | Medium |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/kumod007/sql-problem-solutions/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/kumod007/sql-problem-solutions/tree/main/LeetCode/Easy/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
