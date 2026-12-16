@@ -27,4 +27,4 @@ where s1.people>=100),
         select id3 from table_1)
     
     select s.* from table_2 as t
-    join stadium as s on t.id1=s.id;
+    join stadium as s on t.id1=s.id order by s.visit_date;
