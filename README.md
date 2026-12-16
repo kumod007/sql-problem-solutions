@@ -14,6 +14,7 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [0262-trips-and-users](https://github.com/kumod007/sql-problem-solutions/tree/main/0262-trips-and-users/) | Hard |
 | [0550-game-play-analysis-iv](https://github.com/kumod007/sql-problem-solutions/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/kumod007/sql-problem-solutions/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
+| [0601-human-traffic-of-stadium](https://github.com/kumod007/sql-problem-solutions/tree/main/0601-human-traffic-of-stadium/) | Hard |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/kumod007/sql-problem-solutions/tree/main/0602-friend-requests-ii-who-has-the-most-friends/) | Medium |
 | [0626-exchange-seats](https://github.com/kumod007/sql-problem-solutions/tree/main/0626-exchange-seats/) | Medium |
 | [1164-product-price-at-a-given-date](https://github.com/kumod007/sql-problem-solutions/tree/main/1164-product-price-at-a-given-date/) | Medium |
