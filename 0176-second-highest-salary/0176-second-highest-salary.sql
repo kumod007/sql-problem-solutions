@@ -22,4 +22,9 @@
 --     select null) as table_2 limit 1 
 
 -- Method 3: Using Select only
-select (select distinct salary from employee order by salary desc limit 1 offset 1) SecondHighestSalary;
+-- select (select distinct salary from employee order by salary desc limit 1 offset 1) SecondHighestSalary;
+
+
+-- Method 4: Using Max Logic
+select max(salary) as SecondHighestSalary  from employee
+where salary <(select max(salary) from employee);
