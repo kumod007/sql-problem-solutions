@@ -9,11 +9,20 @@
 --     select Department,name as Employee, salary as Salary from table_2 where ranking=1;
 
 
--- Method 2: Using Joins
+-- Method 2: Using Correlated Query
+-- with table_1 as (
+-- select * from employee as e1
+-- where salary=(select max(salary) from employee as e2 where e1.departmentid=e2.departmentid group by e2.departmentid))
+-- select d.name as Department, t1.name as Employee, t1.salary as Salary from table_1 as t1
+-- join department as d on t1.departmentid=d.id;
 
+
+
+-- Method 3: Using Group By concept
 with table_1 as (
-select * from employee as e1
-where salary=(select max(salary) from employee as e2 where e1.departmentid=e2.departmentid group by e2.departmentid))
+select e.departmentid,d.name as Department,max(salary) as Salary from employee as e
+join department as d on  d.id=e.departmentid 
+group by e.departmentid,d.name)
 
-select d.name as Department, t1.name as Employee, t1.salary as Salary from table_1 as t1
-join department as d on t1.departmentid=d.id;
+select Department, name as Employee, e2.Salary from table_1 as t1
+join employee as e2 on t1.departmentid=e2.departmentid and e2.salary=t1.salary;
