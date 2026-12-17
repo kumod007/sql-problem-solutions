@@ -17,10 +17,13 @@
 
 
 -- Method 3: Using Correlated Query
-with table_1 as (
-    select * from delivery as d1
-    where order_date=(select min(order_date) from delivery as d2 where d1.customer_id=d2.customer_id))
+-- with table_1 as (
+--     select * from delivery as d1
+--     where order_date=(select min(order_date) from delivery as d2 where d1.customer_id=d2.customer_id))
+--     select round(100*count(*)/(select count(*) from table_1),2) as immediate_percentage from table_1
+--     where order_date=customer_pref_delivery_date;
 
 
-    select round(100*count(*)/(select count(*) from table_1),2) as immediate_percentage from table_1
-    where order_date=customer_pref_delivery_date;
+-- Method 4: Using Nested subquery
+select round(100*avg(order_date=customer_pref_delivery_date),2) as immediate_percentage 
+from delivery where (customer_id,order_date) in (select customer_id,min(order_date) from delivery group by customer_id);
