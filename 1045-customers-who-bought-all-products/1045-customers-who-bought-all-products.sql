@@ -1,0 +1,8 @@
+# Write your MySQL query statement below
+
+with table_1 as (select distinct * from customer)
+
+
+select customer_id from customer as c
+join product as p on c.product_key=p.product_key
+group by customer_id having count(distinct p.product_key)=(select count(distinct product_key) from product);
