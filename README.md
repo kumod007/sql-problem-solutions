@@ -21,6 +21,7 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [0601-human-traffic-of-stadium](https://github.com/kumod007/sql-problem-solutions/tree/main/0601-human-traffic-of-stadium/) | Hard |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/kumod007/sql-problem-solutions/tree/main/0602-friend-requests-ii-who-has-the-most-friends/) | Medium |
 | [0626-exchange-seats](https://github.com/kumod007/sql-problem-solutions/tree/main/0626-exchange-seats/) | Medium |
+| [1070-product-sales-analysis-iii](https://github.com/kumod007/sql-problem-solutions/tree/main/1070-product-sales-analysis-iii/) | Medium |
 | [1164-product-price-at-a-given-date](https://github.com/kumod007/sql-problem-solutions/tree/main/1164-product-price-at-a-given-date/) | Medium |
 | [1174-immediate-food-delivery-ii](https://github.com/kumod007/sql-problem-solutions/tree/main/1174-immediate-food-delivery-ii/) | Medium |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/kumod007/sql-problem-solutions/tree/main/1204-last-person-to-fit-in-the-bus/) | Medium |
