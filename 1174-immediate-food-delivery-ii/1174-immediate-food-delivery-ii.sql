@@ -1,7 +1,16 @@
 # Write your MySQL query statement below
 
+-- Method 1: Using Joins
+-- with table_1 as (
+--     select customer_id,min(order_date) as first_order from delivery group by customer_id)
+-- select round(100*count(*)/(select count(*) from table_1),2) as immediate_percentage  from table_1 as t1
+-- join delivery as d on t1.customer_id=d.customer_id and t1.first_order=d.customer_pref_delivery_date;
 
-with table_1 as (select customer_id,min(order_date) as first_order from delivery group by customer_id)
 
-select round(100*count(*)/(select count(*) from table_1),2) as immediate_percentage  from table_1 as t1
-join delivery as d on t1.customer_id=d.customer_id and t1.first_order=d.customer_pref_delivery_date;
+-- Method 2: Using Windows Function
+
+with table_1 as (
+    select *,row_number() over(partition by customer_id order by order_date) as ranking from delivery)
+
+    select round(100*count(*)/(select count(*) from table_1 where ranking=1),2) as immediate_percentage  
+    from table_1 where ranking=1 and order_date=customer_pref_delivery_date;
