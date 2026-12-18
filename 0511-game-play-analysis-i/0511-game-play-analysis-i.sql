@@ -11,5 +11,11 @@
 
 
 -- Method 3: Using Correlated Query
+-- select a1.player_id,a1.event_date as first_login from activity as a1
+-- where a1.event_date=(select min(a2.event_date) from activity as a2 where a1.player_id=a2.player_id);
+
+
+-- Method 4: Using Joins
 select a1.player_id,a1.event_date as first_login from activity as a1
-where a1.event_date=(select min(a2.event_date) from activity as a2 where a1.player_id=a2.player_id);
+left join activity as a2 on a2.event_date<a1.event_date and a1.player_id=a2.player_id
+where a2.player_id is null;
