@@ -4,13 +4,15 @@
 -- select name as customers from customers 
 -- where id not in (select distinct customerid from orders);
 
-
 -- Method 2: Using Left Join
 -- select c.name as Customers from customers as c
 -- left join orders as o on c.id=o.customerid 
 -- where o.customerid is null;
 
-
 -- Method 3: Using Correlated Query
+-- select name as Customers from customers as c
+-- where not exists (select 1 from orders as o where c.id=o.customerid);
+
+-- Method 4: 
 select name as Customers from customers as c
-where not exists (select 1 from orders as o where c.id=o.customerid)
+where (select count(o.customerid) from orders as o where c.id=o.customerid)=0;
