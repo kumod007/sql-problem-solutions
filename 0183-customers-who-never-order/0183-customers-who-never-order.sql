@@ -17,6 +17,10 @@
 -- select name as Customers from customers as c
 -- where (select count(o.customerid) from orders as o where c.id=o.customerid)=0;
 
--- Method 3: Using Correlated Query
-select name as Customers from customers as c
-where c.id>all(select o.customerid from orders as o where c.id=o.customerid);
+-- Method 5: Using Correlated Query
+-- select name as Customers from customers as c
+-- where c.id>all(select o.customerid from orders as o where c.id=o.customerid);
+
+-- Method 6: Using Except
+select name as Customers from customers
+where id in (select id from customers except select customerid from orders);
