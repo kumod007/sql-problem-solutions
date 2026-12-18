@@ -12,5 +12,10 @@
 
 
 -- Method 3: Using Group By
+-- delete from person
+-- where id not in (select id from(select min(id) as id from person group by email) as t1);
+
+
+-- Method 4: Using Windows Function
 delete from person
-where id not in (select id from(select min(id) as id from person group by email) as t1);
+where id in (select id from (select id,row_number() over(partition by email order by id) as ranking from person) as t1 where ranking>1)
