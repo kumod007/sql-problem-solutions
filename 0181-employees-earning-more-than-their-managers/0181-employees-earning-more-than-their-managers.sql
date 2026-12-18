@@ -16,5 +16,10 @@
 -- where exists (select m.salary from employee as m where e.managerid=m.id and e.salary>m.salary);
 
 -- Method 4: Using Correlated Query + Any
+-- select e.name as Employee from employee as e
+-- where e.salary>any(select m.salary from employee as m where e.managerid=m.id);
+
+
+-- Method 5: Using Correlated Query + In
 select e.name as Employee from employee as e
-where e.salary>any(select m.salary from employee as m where e.managerid=m.id);
+where e.managerid in (select m.id from employee as m where e.managerid=m.id and m.salary<e.salary);
