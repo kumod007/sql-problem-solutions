@@ -19,6 +19,7 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [0196-delete-duplicate-emails](https://github.com/kumod007/sql-problem-solutions/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [0197-rising-temperature](https://github.com/kumod007/sql-problem-solutions/tree/main/0197-rising-temperature/) | Easy |
 | [0262-trips-and-users](https://github.com/kumod007/sql-problem-solutions/tree/main/0262-trips-and-users/) | Hard |
+| [0511-game-play-analysis-i](https://github.com/kumod007/sql-problem-solutions/tree/main/0511-game-play-analysis-i/) | Easy |
 | [0550-game-play-analysis-iv](https://github.com/kumod007/sql-problem-solutions/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/kumod007/sql-problem-solutions/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0585-investments-in-2016](https://github.com/kumod007/sql-problem-solutions/tree/main/0585-investments-in-2016/) | Medium |
