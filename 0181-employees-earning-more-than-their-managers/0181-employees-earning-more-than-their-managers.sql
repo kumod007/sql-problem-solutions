@@ -12,6 +12,9 @@
 
 
 -- Method 3: Using Correlated Subquery + Exists
-select e.name as Employee from employee as e
-where exists (select m.salary from employee as m where e.managerid=m.id and e.salary>m.salary);
+-- select e.name as Employee from employee as e
+-- where exists (select m.salary from employee as m where e.managerid=m.id and e.salary>m.salary);
 
+-- Method 4: Using Correlated Query + Any
+select e.name as Employee from employee as e
+where e.salary>any(select m.salary from employee as m where e.managerid=m.id);
