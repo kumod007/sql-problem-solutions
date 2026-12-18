@@ -14,6 +14,11 @@
 -- where datediff(recorddate,next_day)=1 and temperature>next_day_temp
 
 
--- Method 3: Using Correlated Query
-select w1.id as Id from weather as w1
-where exists (select 1 from weather as w2 where w1.recorddate=date_add(w2.recorddate,interval 1 day) and w1.temperature>w2.temperature);
+-- Method 3: Using Correlated Query + Exists
+-- select w1.id as Id from weather as w1
+-- where exists (select 1 from weather as w2 where w1.recorddate=date_add(w2.recorddate,interval 1 day) and w1.temperature>w2.temperature);
+
+
+-- Method 4: Using Correlated Query + Where
+select w1.id as ID from weather as w1
+where w1.temperature>(select w2.temperature from weather as w2 where datediff(w1.recorddate,w2.recorddate)=1)
