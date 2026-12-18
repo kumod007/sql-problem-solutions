@@ -13,5 +13,10 @@
 -- where (select count(email) from person as p2 where p1.email=p2.email)>1;
 
 -- Method 4: Using Self Join
-select distinct p1.email from person as p1
-join person as p2 on p1.email=p2.email and p2.id>p1.id;
+-- select distinct p1.email from person as p1
+-- join person as p2 on p1.email=p2.email and p2.id>p1.id;
+
+-- Method 5: Using Windows Function
+select distinct email from (
+    select *, row_number() over(partition by email order by id asc) as ranking from person) as table_1
+where ranking>1;
