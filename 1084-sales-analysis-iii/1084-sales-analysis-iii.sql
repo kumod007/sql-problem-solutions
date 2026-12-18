@@ -1,6 +1,13 @@
 # Write your MySQL query statement below
 
-select distinct p.product_id,p.product_name from product as p
-join sales as s on p.product_id=s.product_id
-where s.sale_date between "2019-01-01" and "2019-03-31"
-and p.product_id not in (select product_id from sales where sale_date not between "2019-01-01" and "2019-03-31");
+-- Method 1: Using joins and subquery 
+-- select distinct p.product_id,p.product_name from product as p
+-- join sales as s on p.product_id=s.product_id
+-- where s.sale_date between "2019-01-01" and "2019-03-31"
+-- and p.product_id not in (select product_id from sales where sale_date not between "2019-01-01" and "2019-03-31");
+
+
+
+select product_id,product_name from product where product_id in (
+    select product_id from sales where product_id not in (
+        select product_id from sales where sale_date<"2019-01-01" or sale_date>"2019-03-31"));
