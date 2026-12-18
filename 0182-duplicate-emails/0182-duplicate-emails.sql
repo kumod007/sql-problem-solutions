@@ -17,6 +17,9 @@
 -- join person as p2 on p1.email=p2.email and p2.id>p1.id;
 
 -- Method 5: Using Windows Function
-select distinct email from (
-    select *, row_number() over(partition by email order by id asc) as ranking from person) as table_1
-where ranking>1;
+-- select distinct email from (
+--     select *, row_number() over(partition by email order by id asc) as ranking from person) as table_1
+-- where ranking>1;
+
+-- Method 6: Using Group By + Unique Logic
+select distinct email from person group by email having min(id)<>max(id);
