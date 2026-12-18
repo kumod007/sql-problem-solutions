@@ -19,3 +19,4 @@
 select a1.player_id,a1.event_date as first_login from activity as a1
 left join activity as a2 on a2.event_date<a1.event_date and a1.player_id=a2.player_id
 where a2.player_id is null;
+
