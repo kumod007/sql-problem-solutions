@@ -13,6 +13,10 @@
 -- select name as Customers from customers as c
 -- where not exists (select 1 from orders as o where c.id=o.customerid);
 
--- Method 4: 
+-- Method 4: Using Correlated query + Where
+-- select name as Customers from customers as c
+-- where (select count(o.customerid) from orders as o where c.id=o.customerid)=0;
+
+-- Method 3: Using Correlated Query
 select name as Customers from customers as c
-where (select count(o.customerid) from orders as o where c.id=o.customerid)=0;
+where c.id>all(select o.customerid from orders as o where c.id=o.customerid);
