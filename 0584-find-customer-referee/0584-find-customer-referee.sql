@@ -11,4 +11,7 @@
 
 
 -- Method 3: Using Null Safe Operator
-select name from customer where not(referee_id<=>2);
+-- select name from customer where not(referee_id<=>2);
+
+-- Method 4: Using Coalesce
+select name from customer where coalesce(referee_id,0)<>2;
