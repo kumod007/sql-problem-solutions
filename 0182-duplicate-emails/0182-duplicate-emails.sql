@@ -1,5 +1,8 @@
 # Write your MySQL query statement below
 
--- Method 1:
-select email from person
-group by email having count(*)>1
+-- Method 1: Using Group By
+-- select email from person group by email having count(*)>1
+
+-- Method 2: Using 
+select distinct email from person as p1
+where exists (select 1 from person as p2 where p1.email=p2.email and p2.id>p1.id);
