@@ -14,9 +14,17 @@
 -- from person as p;
 
 
--- Method 3: Using Inner Join + Union ALL
+-- Method 3: Using Inner Join + Not In
+-- select  p.firstname,p.lastname,a.city,a.state from person as p
+-- join address as a on a.personid=p.personid
+-- union all
+-- select firstname,lastname,null as city,null as state from person 
+-- where personid not in (select distinct personid from address);
+
+
+-- Method 4: Inner Join + Not Exists
 select  p.firstname,p.lastname,a.city,a.state from person as p
 join address as a on a.personid=p.personid
-union
-select firstname,lastname,null as city,null as state from person 
-where personid not in (select distinct personid from address);
+union all
+select firstname,lastname,null as city,null as state from person as p 
+where not exists (select 1 from address as a where a.personid=p.personid);
