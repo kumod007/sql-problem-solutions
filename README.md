@@ -33,6 +33,7 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [0607-sales-person](https://github.com/kumod007/sql-problem-solutions/tree/main/0607-sales-person/) | Easy |
 | [0608-tree-node](https://github.com/kumod007/sql-problem-solutions/tree/main/0608-tree-node/) | Medium |
 | [0610-triangle-judgement](https://github.com/kumod007/sql-problem-solutions/tree/main/0610-triangle-judgement/) | Easy |
+| [0619-biggest-single-number](https://github.com/kumod007/sql-problem-solutions/tree/main/0619-biggest-single-number/) | Easy |
 | [0626-exchange-seats](https://github.com/kumod007/sql-problem-solutions/tree/main/0626-exchange-seats/) | Medium |
 | [1045-customers-who-bought-all-products](https://github.com/kumod007/sql-problem-solutions/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1070-product-sales-analysis-iii](https://github.com/kumod007/sql-problem-solutions/tree/main/1070-product-sales-analysis-iii/) | Medium |
