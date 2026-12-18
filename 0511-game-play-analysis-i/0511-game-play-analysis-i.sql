@@ -5,6 +5,11 @@
 
 
 -- Method 2: Using WIndows Function
-select player_id,event_date as first_login from (
-select *,row_number() over(partition by player_id order by event_date)as ranking from activity) as table_1
-where ranking=1;
+-- select player_id,event_date as first_login from (
+-- select *,row_number() over(partition by player_id order by event_date)as ranking from activity) as table_1
+-- where ranking=1;
+
+
+-- Method 3: Using Correlated Query
+select a1.player_id,a1.event_date as first_login from activity as a1
+where a1.event_date=(select min(a2.event_date) from activity as a2 where a1.player_id=a2.player_id);
