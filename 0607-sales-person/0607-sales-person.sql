@@ -1,7 +1,13 @@
 # Write your MySQL query statement below
 
+-- Method 1: Using Subquery + Joins
+-- select name from salesperson where sales_id not in (
+--     select o.sales_id from company as c
+--     join orders as o on c.com_id=o.com_id
+--     where c.name="red");
 
+
+-- Method 2:
 select name from salesperson where sales_id not in (
-select o.sales_id from company as c
-join orders as o on c.com_id=o.com_id
-where c.name="red");
+    select sales_id from orders where com_id in (
+        select com_id from company where name="red"));
