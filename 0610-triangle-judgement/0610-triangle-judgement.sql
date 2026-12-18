@@ -1,6 +1,11 @@
 # Write your MySQL query statement below
 
-select *,
-    case
-        when x+y>z and y+z>x and x+z>y then "Yes" else "No" end as triangle
-         from triangle;
+-- Method 1: Using Case Statements
+-- select *,
+--     case
+--         when x+y>z and y+z>x and x+z>y then "Yes" else "No" end as triangle
+-- from triangle;
+
+
+-- Method 1: Using Case Statements
+select *,if(x+y>z and y+z>x and x+z>y,"Yes","No") as triangle from triangle;
