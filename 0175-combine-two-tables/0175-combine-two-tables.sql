@@ -11,7 +11,7 @@
 select p.firstname,p.lastname,
     (select a.city from address as a where p.personid=a.personid) as city,
     (select a.state from address as a where p.personid=a.personid) as state
-from person as p
+from person as p;
 
 
 
