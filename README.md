@@ -39,6 +39,7 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [0627-swap-sex-of-employees](https://github.com/kumod007/sql-problem-solutions/tree/main/0627-swap-sex-of-employees/) | Easy |
 | [1045-customers-who-bought-all-products](https://github.com/kumod007/sql-problem-solutions/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/kumod007/sql-problem-solutions/tree/main/1050-actors-and-directors-who-cooperated-at-least-three-times/) | Easy |
+| [1068-product-sales-analysis-i](https://github.com/kumod007/sql-problem-solutions/tree/main/1068-product-sales-analysis-i/) | Easy |
 | [1070-product-sales-analysis-iii](https://github.com/kumod007/sql-problem-solutions/tree/main/1070-product-sales-analysis-iii/) | Medium |
 | [1164-product-price-at-a-given-date](https://github.com/kumod007/sql-problem-solutions/tree/main/1164-product-price-at-a-given-date/) | Medium |
 | [1174-immediate-food-delivery-ii](https://github.com/kumod007/sql-problem-solutions/tree/main/1174-immediate-food-delivery-ii/) | Medium |
