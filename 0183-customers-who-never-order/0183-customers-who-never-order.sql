@@ -6,6 +6,11 @@
 
 
 -- Method 2: Using Left Join
-select c.name as Customers from customers as c
-left join orders as o on c.id=o.customerid 
-where o.customerid is null;
+-- select c.name as Customers from customers as c
+-- left join orders as o on c.id=o.customerid 
+-- where o.customerid is null;
+
+
+-- Method 3: Using Correlated Query
+select name as Customers from customers as c
+where not exists (select 1 from orders as o where c.id=o.customerid)
