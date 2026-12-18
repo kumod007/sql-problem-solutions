@@ -22,4 +22,4 @@
 -- where ranking>1;
 
 -- Method 6: Using Group By + Unique Logic
-select distinct email from person group by email having min(id)<>max(id);
+select  email from person group by email having min(id)<>max(id);
