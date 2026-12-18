@@ -7,5 +7,11 @@
 
 
 -- Method 2: Using Correlated Subquery
+-- select e.name as Employee from employee as e
+-- where e.salary>(select m.salary from employee as m where e.managerid=m.id);
+
+
+-- Method 3: Using Correlated Subquery + Exists
 select e.name as Employee from employee as e
-where e.salary>(select m.salary from employee as m where e.managerid=m.id)
+where exists (select m.salary from employee as m where e.managerid=m.id and e.salary>m.salary);
+
