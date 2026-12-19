@@ -52,6 +52,7 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [1204-last-person-to-fit-in-the-bus](https://github.com/kumod007/sql-problem-solutions/tree/main/1204-last-person-to-fit-in-the-bus/) | Medium |
 | [1211-queries-quality-and-percentage](https://github.com/kumod007/sql-problem-solutions/tree/main/1211-queries-quality-and-percentage/) | Easy |
 | [1251-average-selling-price](https://github.com/kumod007/sql-problem-solutions/tree/main/1251-average-selling-price/) | Easy |
+| [1280-students-and-examinations](https://github.com/kumod007/sql-problem-solutions/tree/main/1280-students-and-examinations/) | Easy |
 | [1321-restaurant-growth](https://github.com/kumod007/sql-problem-solutions/tree/main/1321-restaurant-growth/) | Medium |
 | [1341-movie-rating](https://github.com/kumod007/sql-problem-solutions/tree/main/1341-movie-rating/) | Medium |
 | [1484-group-sold-products-by-the-date](https://github.com/kumod007/sql-problem-solutions/tree/main/1484-group-sold-products-by-the-date/) | Easy |
