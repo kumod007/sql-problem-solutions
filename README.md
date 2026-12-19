@@ -61,6 +61,7 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [1484-group-sold-products-by-the-date](https://github.com/kumod007/sql-problem-solutions/tree/main/1484-group-sold-products-by-the-date/) | Easy |
 | [1517-find-users-with-valid-e-mails](https://github.com/kumod007/sql-problem-solutions/tree/main/1517-find-users-with-valid-e-mails/) | Easy |
 | [1527-patients-with-a-condition](https://github.com/kumod007/sql-problem-solutions/tree/main/1527-patients-with-a-condition/) | Easy |
+| [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/kumod007/sql-problem-solutions/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/kumod007/sql-problem-solutions/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/kumod007/sql-problem-solutions/tree/main/LeetCode/Easy/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
