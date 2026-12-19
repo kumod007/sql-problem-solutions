@@ -75,4 +75,5 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [1789-primary-department-for-each-employee](https://github.com/kumod007/sql-problem-solutions/tree/main/1789-primary-department-for-each-employee/) | Easy |
 | [1795-rearrange-products-table](https://github.com/kumod007/sql-problem-solutions/tree/main/1795-rearrange-products-table/) | Easy |
 | [1873-calculate-special-bonus](https://github.com/kumod007/sql-problem-solutions/tree/main/1873-calculate-special-bonus/) | Easy |
+| [1890-the-latest-login-in-2020](https://github.com/kumod007/sql-problem-solutions/tree/main/1890-the-latest-login-in-2020/) | Easy |
 <!---LeetCode Topics End-->
