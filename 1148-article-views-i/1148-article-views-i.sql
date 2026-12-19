@@ -10,6 +10,10 @@
 
 
 -- Method 3: Using Self Join
-select  distinct v1.author_id as id from views as v1 
-join views as v2 on v1.article_id=v2.article_id and v1.author_id=v2.viewer_id
-order by id;
+-- select  distinct v1.author_id as id from views as v1 
+-- join views as v2 on v1.article_id=v2.article_id and v1.author_id=v2.viewer_id order by id;
+
+
+-- Method 4: Using In Operator
+select distinct author_id as id from views 
+where (article_id,author_id) in (select article_id,viewer_id from views) order by id;
