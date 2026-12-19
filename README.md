@@ -50,6 +50,7 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [1179-reformat-department-table](https://github.com/kumod007/sql-problem-solutions/tree/main/1179-reformat-department-table/) | Easy |
 | [1193-monthly-transactions-i](https://github.com/kumod007/sql-problem-solutions/tree/main/1193-monthly-transactions-i/) | Medium |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/kumod007/sql-problem-solutions/tree/main/1204-last-person-to-fit-in-the-bus/) | Medium |
+| [1211-queries-quality-and-percentage](https://github.com/kumod007/sql-problem-solutions/tree/main/1211-queries-quality-and-percentage/) | Easy |
 | [1321-restaurant-growth](https://github.com/kumod007/sql-problem-solutions/tree/main/1321-restaurant-growth/) | Medium |
 | [1341-movie-rating](https://github.com/kumod007/sql-problem-solutions/tree/main/1341-movie-rating/) | Medium |
 | [1484-group-sold-products-by-the-date](https://github.com/kumod007/sql-problem-solutions/tree/main/1484-group-sold-products-by-the-date/) | Easy |
