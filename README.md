@@ -74,4 +74,5 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [1757-recyclable-and-low-fat-products](https://github.com/kumod007/sql-problem-solutions/tree/main/LeetCode/Easy/1757-recyclable-and-low-fat-products/) | Easy |
 | [1789-primary-department-for-each-employee](https://github.com/kumod007/sql-problem-solutions/tree/main/1789-primary-department-for-each-employee/) | Easy |
 | [1795-rearrange-products-table](https://github.com/kumod007/sql-problem-solutions/tree/main/1795-rearrange-products-table/) | Easy |
+| [1873-calculate-special-bonus](https://github.com/kumod007/sql-problem-solutions/tree/main/1873-calculate-special-bonus/) | Easy |
 <!---LeetCode Topics End-->
