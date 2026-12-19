@@ -56,6 +56,7 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [1321-restaurant-growth](https://github.com/kumod007/sql-problem-solutions/tree/main/1321-restaurant-growth/) | Medium |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/kumod007/sql-problem-solutions/tree/main/1327-list-the-products-ordered-in-a-period/) | Easy |
 | [1341-movie-rating](https://github.com/kumod007/sql-problem-solutions/tree/main/1341-movie-rating/) | Medium |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/kumod007/sql-problem-solutions/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1484-group-sold-products-by-the-date](https://github.com/kumod007/sql-problem-solutions/tree/main/1484-group-sold-products-by-the-date/) | Easy |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/kumod007/sql-problem-solutions/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/kumod007/sql-problem-solutions/tree/main/LeetCode/Easy/1757-recyclable-and-low-fat-products/) | Easy |
