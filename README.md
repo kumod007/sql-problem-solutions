@@ -54,6 +54,7 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [1251-average-selling-price](https://github.com/kumod007/sql-problem-solutions/tree/main/1251-average-selling-price/) | Easy |
 | [1280-students-and-examinations](https://github.com/kumod007/sql-problem-solutions/tree/main/1280-students-and-examinations/) | Easy |
 | [1321-restaurant-growth](https://github.com/kumod007/sql-problem-solutions/tree/main/1321-restaurant-growth/) | Medium |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/kumod007/sql-problem-solutions/tree/main/1327-list-the-products-ordered-in-a-period/) | Easy |
 | [1341-movie-rating](https://github.com/kumod007/sql-problem-solutions/tree/main/1341-movie-rating/) | Medium |
 | [1484-group-sold-products-by-the-date](https://github.com/kumod007/sql-problem-solutions/tree/main/1484-group-sold-products-by-the-date/) | Easy |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/kumod007/sql-problem-solutions/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
