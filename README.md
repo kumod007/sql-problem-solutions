@@ -72,4 +72,5 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/kumod007/sql-problem-solutions/tree/main/1731-the-number-of-employees-which-report-to-each-employee/) | Easy |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/kumod007/sql-problem-solutions/tree/main/1741-find-total-time-spent-by-each-employee/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/kumod007/sql-problem-solutions/tree/main/LeetCode/Easy/1757-recyclable-and-low-fat-products/) | Easy |
+| [1789-primary-department-for-each-employee](https://github.com/kumod007/sql-problem-solutions/tree/main/1789-primary-department-for-each-employee/) | Easy |
 <!---LeetCode Topics End-->
