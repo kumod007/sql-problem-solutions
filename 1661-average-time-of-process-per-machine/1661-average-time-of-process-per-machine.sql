@@ -7,7 +7,16 @@
 -- group by a1.machine_id
 
 
--- Method 2:
+-- Method 2: Using Condiitonal Statements
+-- select machine_id,
+-- round(sum(case when activity_type="end" then timestamp else -timestamp end)/count(distinct process_id),3) as processing_time from activity group by machine_id;
 
-select machine_id,
-round(sum(case when activity_type="end" then timestamp else -timestamp end)/count(distinct process_id),3) as processing_time from activity group by machine_id;
+
+-- Metod 3: Using Pivot
+with table_1 as (
+select machine_id,count(distinct process_id) as cnt,
+    sum(case when activity_type="start" then timestamp end) as start_time,
+    sum(case when activity_type="end" then timestamp end) as end_time from activity
+group by machine_id)
+
+select machine_id,round((end_time-start_time)/cnt,3) as processing_time from table_1;
