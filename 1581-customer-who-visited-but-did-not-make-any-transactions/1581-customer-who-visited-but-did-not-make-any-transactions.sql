@@ -9,6 +9,12 @@
 
 
 -- Method 2: Using Joins
+-- select customer_id,count(*) as count_no_trans from visits as v
+-- left join transactions as t on v.visit_id=t.visit_id
+-- where t.visit_id is null group by customer_id;
+
+
+-- Method 3: Using correlted query
 select customer_id,count(*) as count_no_trans from visits as v
-left join transactions as t on v.visit_id=t.visit_id
-where t.visit_id is null group by customer_id;
+where visit_id not in (select visit_id from transactions as t where v.visit_id=t.visit_id)
+group by customer_id;
