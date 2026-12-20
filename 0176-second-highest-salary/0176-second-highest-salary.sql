@@ -6,6 +6,10 @@
 
 
 -- Method 2: Using Windows Function
-select(select salary from (
-    select *,dense_rank() over(order by salary desc) as ranking from employee) as table_1
-where ranking=2 limit 1) as SecondHighestSalary;
+-- select(select salary from (
+--     select *,dense_rank() over(order by salary desc) as ranking from employee) as table_1
+-- where ranking=2 limit 1) as SecondHighestSalary;
+
+-- Method 3: Using Distinct + Offset
+select(select distinct salary from employee order by salary desc
+         limit 1 offset 1) as SecondHighestSalary;
