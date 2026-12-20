@@ -7,6 +7,11 @@
 
 
 -- Method 2: Using Joins
-select m.name from employee as e
-join employee as m on e.managerid=m.id
-group by m.id,m.name having count(*)>=5;
+-- select m.name from employee as e
+-- join employee as m on e.managerid=m.id
+-- group by m.id,m.name having count(*)>=5;
+
+
+-- Method 3: Using Correlated Query
+select name from employee as e
+where (select count(*) from employee as m where m.managerid=e.id)>=5; 
