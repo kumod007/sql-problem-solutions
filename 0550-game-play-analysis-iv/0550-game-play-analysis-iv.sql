@@ -20,6 +20,4 @@
 -- Method 3: Using Correlated Query
 select round(count(*)/(select count(distinct player_id) from activity),2) as fraction
 from activity as a1
-where exists (select 1 from activity as a2 where a1.player_id=a2.player_id 
-                and datediff(a1.event_date,a2.event_date)=1)
-and (a1.player_id,a1.event_date) in (select player_id,date_add(min(event_date),interval 1 day) from activity group by player_id);
+where (player_id,event_date) in (select player_id,date_add(min(event_date),interval 1 day) from activity group by player_id);
