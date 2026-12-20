@@ -45,6 +45,7 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [1084-sales-analysis-iii](https://github.com/kumod007/sql-problem-solutions/tree/main/1084-sales-analysis-iii/) | Easy |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/kumod007/sql-problem-solutions/tree/main/1141-user-activity-for-the-past-30-days-i/) | Easy |
 | [1148-article-views-i](https://github.com/kumod007/sql-problem-solutions/tree/main/1148-article-views-i/) | Easy |
+| [1158-market-analysis-i](https://github.com/kumod007/sql-problem-solutions/tree/main/1158-market-analysis-i/) | Medium |
 | [1164-product-price-at-a-given-date](https://github.com/kumod007/sql-problem-solutions/tree/main/1164-product-price-at-a-given-date/) | Medium |
 | [1174-immediate-food-delivery-ii](https://github.com/kumod007/sql-problem-solutions/tree/main/1174-immediate-food-delivery-ii/) | Medium |
 | [1179-reformat-department-table](https://github.com/kumod007/sql-problem-solutions/tree/main/1179-reformat-department-table/) | Easy |
