@@ -1,0 +1,8 @@
+# Write your MySQL query statement below
+
+
+-- Method 1: 
+
+select stock_name,
+    sum(case when operation="sell" then price else -price end) as capital_gain_loss 
+from stocks group by stock_name;
