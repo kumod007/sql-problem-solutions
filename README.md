@@ -89,5 +89,6 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [3465-find-products-with-valid-serial-numbers](https://github.com/kumod007/sql-problem-solutions/tree/main/3465-find-products-with-valid-serial-numbers/) | Easy |
 | [3475-dna-pattern-recognition](https://github.com/kumod007/sql-problem-solutions/tree/main/3475-dna-pattern-recognition/) | Medium |
 | [3497-analyze-subscription-conversion](https://github.com/kumod007/sql-problem-solutions/tree/main/3497-analyze-subscription-conversion/) | Medium |
+| [3564-seasonal-sales-analysis](https://github.com/kumod007/sql-problem-solutions/tree/main/3564-seasonal-sales-analysis/) | Medium |
 | [3570-find-books-with-no-available-copies](https://github.com/kumod007/sql-problem-solutions/tree/main/3570-find-books-with-no-available-copies/) | Easy |
 <!---LeetCode Topics End-->
