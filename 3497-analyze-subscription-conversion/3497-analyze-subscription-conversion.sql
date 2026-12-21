@@ -3,8 +3,7 @@
 
 
 with table_1 as ( select user_id from useractivity 
-group by user_id having group_concat(distinct activity_type separator ",") like "%paid%" 
-and group_concat(distinct activity_type separator ",") like "%free_trial%")
+group by user_id having sum(activity_type="free_trial")>0 and sum(activity_type="paid")>0)
 
 select user_id,
     round(avg(case when activity_type="free_trial" then activity_duration end),2) as trial_avg_duration,
