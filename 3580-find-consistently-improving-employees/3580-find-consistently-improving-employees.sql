@@ -27,14 +27,27 @@
 -- from table_2 where rating<second_rating and second_rating<third_rating
 -- order by improvement_score desc,name;
 
-
--- Method 3: Using CTE + Joins
-with table_1 as (
-select t.*,e.name from (select * from performance_reviews as p1
-where (select count(*) from performance_reviews as p2 where p1.employee_id=p2.employee_id
-            and p2.review_date>p1.review_date)<=2) as t
-join employees as e on t.employee_id=e.employee_id)
+-- Method 3: Using CTE + Correlated Query + Joins
+-- with table_1 as (
+-- select t.*,e.name from (select * from performance_reviews as p1
+-- where (select count(*) from performance_reviews as p2 where p1.employee_id=p2.employee_id
+--             and p2.review_date>p1.review_date)<=2) as t
+-- join employees as e on t.employee_id=e.employee_id)
  
+-- select t1.employee_id,t1.name,(t3.rating-t1.rating) as improvement_score from table_1 as t1
+-- join table_1 as t2 on t1.employee_id=t2.employee_id and t1.review_date<t2.review_date
+-- join table_1 as t3 on t1.employee_id=t3.employee_id and t2.review_date<t3.review_date
+-- where t1.rating<t2.rating and t2.rating<t3.rating order by improvement_score desc,name;
+
+
+-- Method 4: Using CTE + Joins
+with table_1 as (
+select t.*,e.name from (
+select p1.review_id,p1.employee_id,p1.review_date,p1.rating from performance_reviews as p1
+left join performance_reviews  as p2 on p1.employee_id=p2.employee_id and p2.review_date>p1.review_date
+group by p1.review_id,p1.employee_id,p1.review_date,p1.rating having count(p2.review_id)<=2) as t
+join employees as e on t.employee_id=e.employee_id)
+
 select t1.employee_id,t1.name,(t3.rating-t1.rating) as improvement_score from table_1 as t1
 join table_1 as t2 on t1.employee_id=t2.employee_id and t1.review_date<t2.review_date
 join table_1 as t3 on t1.employee_id=t3.employee_id and t2.review_date<t3.review_date
