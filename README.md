@@ -91,4 +91,5 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [3497-analyze-subscription-conversion](https://github.com/kumod007/sql-problem-solutions/tree/main/3497-analyze-subscription-conversion/) | Medium |
 | [3564-seasonal-sales-analysis](https://github.com/kumod007/sql-problem-solutions/tree/main/3564-seasonal-sales-analysis/) | Medium |
 | [3570-find-books-with-no-available-copies](https://github.com/kumod007/sql-problem-solutions/tree/main/3570-find-books-with-no-available-copies/) | Easy |
+| [3580-find-consistently-improving-employees](https://github.com/kumod007/sql-problem-solutions/tree/main/3580-find-consistently-improving-employees/) | Medium |
 <!---LeetCode Topics End-->
