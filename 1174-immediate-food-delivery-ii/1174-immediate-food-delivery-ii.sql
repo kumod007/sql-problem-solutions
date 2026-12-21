@@ -8,22 +8,15 @@
 
 
 -- Method 2: Using Windows Function
-with table_1 as (
-select *,rank() over(partition by customer_id order by order_date) as ranking from delivery)
-
-select round(100*sum(order_date=customer_pref_delivery_date)/count(*),2) as immediate_percentage from table_1 where ranking=1;
-
-
-
-
+-- with table_1 as (
+-- select *,rank() over(partition by customer_id order by order_date) as ranking from delivery)
+-- select round(100*sum(order_date=customer_pref_delivery_date)/count(*),2) as immediate_percentage from table_1 where ranking=1;
 
 
 -- Method 3: Using Correlated Query
--- with table_1 as (
---     select * from delivery as d1
---     where order_date=(select min(order_date) from delivery as d2 where d1.customer_id=d2.customer_id))
---     select round(100*count(*)/(select count(*) from table_1),2) as immediate_percentage from table_1
---     where order_date=customer_pref_delivery_date;
+select round(100*sum(order_date=customer_pref_delivery_date)/count(*),2) as immediate_percentage from delivery as d1 where (select count(*) from delivery as d2 where d1.customer_id=d2.customer_id
+        and d1.order_date>d2.order_date)=0;
+
 
 
 -- -- Method 4: Using Nested subquery
