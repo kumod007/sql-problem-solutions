@@ -1,0 +1,16 @@
+# Write your MySQL query statement below
+
+
+
+
+with table_1 as (
+select p.*,e.name,
+row_number() over(partition by employee_id order by review_date desc) as ranking from performance_reviews as p
+join employees as e on p.employee_id=e.employee_id),
+table_2 as (select employee_id,name,review_date,rating from table_1 as t1 where ranking<=3)
+
+
+select t1.employee_id,t1.name,(t3.rating-t1.rating) as improvement_score from table_2 as t1
+join table_2 as t2 on t1.employee_id=t2.employee_id and t1.review_date<t2.review_date
+join table_2 as t3 on t1.employee_id=t3.employee_id and t2.review_date<t3.review_date
+where t1.rating<t2.rating and t2.rating<t3.rating order by improvement_score desc,name;
