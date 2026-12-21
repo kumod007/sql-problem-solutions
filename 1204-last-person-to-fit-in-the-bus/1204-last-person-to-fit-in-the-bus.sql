@@ -2,8 +2,13 @@
 
 
 -- Method 1: Using Windows Function
-select person_name from (
-    select *,sum(weight) over(order by turn) as weight_total from queue) as table_1 
-where weight_total<=1000 order by turn desc limit 1;
+-- select person_name from (
+--     select *,sum(weight) over(order by turn) as weight_total from queue) as table_1 
+-- where weight_total<=1000 order by turn desc limit 1;
+
 
 #Method 2: Using Self Join
+select person_name from (
+select *,
+    (select sum(q2.weight) from queue as q2 where q1.turn>=q2.turn) as weight_total
+from queue as q1 having weight_total<=1000 order by turn desc limit 1) as table_2;
