@@ -92,4 +92,5 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [3564-seasonal-sales-analysis](https://github.com/kumod007/sql-problem-solutions/tree/main/3564-seasonal-sales-analysis/) | Medium |
 | [3570-find-books-with-no-available-copies](https://github.com/kumod007/sql-problem-solutions/tree/main/3570-find-books-with-no-available-copies/) | Easy |
 | [3580-find-consistently-improving-employees](https://github.com/kumod007/sql-problem-solutions/tree/main/3580-find-consistently-improving-employees/) | Medium |
+| [3601-find-drivers-with-improved-fuel-efficiency](https://github.com/kumod007/sql-problem-solutions/tree/main/3601-find-drivers-with-improved-fuel-efficiency/) | Medium |
 <!---LeetCode Topics End-->
