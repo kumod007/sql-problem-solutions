@@ -21,5 +21,5 @@ select user_id,round(avg(activity_duration),2) as paid_avg_duration from useract
 where activity_type="paid" group by user_id)
 
 
-select t1.user_id,t1.trial_avg_duration,t2.paid_avg_duration from table_1 as t1
-join table_2 as t2 on t1.user_id=t2.user_id;
+select t1.user_id,t1.trial_avg_duration,t2.paid_avg_duration
+from table_1 as t1 join table_2 as t2 on t1.user_id=t2.user_id order by t1.user_id;
