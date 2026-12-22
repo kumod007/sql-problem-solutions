@@ -12,11 +12,14 @@
 
 
 -- Method 2: Using Windows Function
-with table_1 as (select *,
-    row_number() over(partition by patient_id order by case when result="Positive" then 0 else 1 end,test_date) as ranking,
-    min(case when result="Negative" then test_date end) over(partition by patient_id order by test_date
-    rows between 1 following  and unbounded following) as neg_date from covid_tests)
+with table_1 as(select *,
+min(case when result="Positive" then test_date end) over(partition by patient_id) as pos_date from covid_tests),
 
-select p.*,datediff(t.neg_date,t.test_date) as recovery_time from patients as p
-join (select patient_id,test_date,neg_date from table_1 where ranking=1 and neg_date is not null and result="positive") as t
-on p.patient_id=t.patient_id order by recovery_time,patient_name;
+table_2 as (select distinct patient_id,pos_date,
+    min(case when result="Negative" then test_date end) over(partition by patient_id) as neg_date
+    from table_1 where test_date>pos_date)
+
+select p.*,datediff(t.neg_date,t.pos_date) as recovery_time
+from patients as p join table_2 as t on p.patient_id=t.patient_id
+having recovery_time is not null order by recovery_time,patient_name;
+
