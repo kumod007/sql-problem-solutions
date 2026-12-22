@@ -93,4 +93,5 @@ A curated collection of SQL problem solutions from LeetCode, HackerRank, and SQL
 | [3570-find-books-with-no-available-copies](https://github.com/kumod007/sql-problem-solutions/tree/main/3570-find-books-with-no-available-copies/) | Easy |
 | [3580-find-consistently-improving-employees](https://github.com/kumod007/sql-problem-solutions/tree/main/3580-find-consistently-improving-employees/) | Medium |
 | [3601-find-drivers-with-improved-fuel-efficiency](https://github.com/kumod007/sql-problem-solutions/tree/main/3601-find-drivers-with-improved-fuel-efficiency/) | Medium |
+| [3611-find-overbooked-employees](https://github.com/kumod007/sql-problem-solutions/tree/main/3611-find-overbooked-employees/) | Medium |
 <!---LeetCode Topics End-->
