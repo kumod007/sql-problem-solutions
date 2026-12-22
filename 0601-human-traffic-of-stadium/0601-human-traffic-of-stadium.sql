@@ -1,11 +1,22 @@
 # Write your MySQL query statement below
 
 
--- Method 1: using Windows Function
-with table_1 as (select *,id - row_number() over(order by id) as diff from stadium where people>=100)
-select id,visit_date,people from table_1 
-where diff in (select diff from table_1 group by diff having count(*)>=3)
+-- Method 1: using Windows Function Logic 1
+-- with table_1 as (select *,id - row_number() over(order by id) as diff from stadium where people>=100)
+-- select id,visit_date,people from table_1 
+-- where diff in (select diff from table_1 group by diff having count(*)>=3) order by visit_date;
 
+
+-- Method 2: using windows Function Logic 2
+with table_1 as (select *,
+    lag(id,1) over(order by id) as prev_1,
+    lag(id,2) over(order by id) as prev_2,
+    lead(id,1) over(order by id) as next_1,
+    lead(id,2) over(order by id) as next_2 from stadium where people>=100)
+select id,visit_date,people from table_1 
+where (id-prev_1=1 and prev_1-prev_2=1) or 
+      (id-prev_1=1 and next_1-id=1) or
+      (next_1-id=1 and next_2-next_1=1) order by visit_date;
 
 
 -- Method 2: Using Joins
